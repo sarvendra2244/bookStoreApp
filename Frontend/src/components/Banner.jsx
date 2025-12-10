@@ -11,9 +11,13 @@ function Banner() {
               <span className="text-pink-500">new everyday!!!</span>
             </h1>
             <p className="text-sm md:text-xl">
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor,
-              et totam. Tempora amet atque expedita, quae corrupti totam sed
-              pariatur corporis at veniam est voluptas animi!
+              We’re delighted to have you here. Explore a world of stories,
+              wisdom, and imagination—whether you’re searching for timeless
+              classics, thrilling adventures, or the latest bestsellers. Our
+              shelves are filled with books to inspire, entertain, and empower.
+              Take your time, discover hidden gems, and let every page open new
+              horizons. Your next favorite read is waiting—happy browsing and
+              happy reading!
             </p>
             <label className="input input-bordered flex items-center gap-2">
               <svg
